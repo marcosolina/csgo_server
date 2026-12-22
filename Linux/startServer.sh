@@ -18,6 +18,8 @@ $CS2_DIR/game/bin/linuxsteamrt64/cs2 -dedicated \
         -port 27015 \
         -console \
         -usercon \
+        -secure \
+        +ip 0.0.0.0
         +game_type 0 \
         +game_mode 1 \
         +mapgroup mg_active \
